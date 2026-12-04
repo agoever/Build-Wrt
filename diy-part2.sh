@@ -121,7 +121,7 @@ git clone https://github.com/linkease/nas-packages-luci package/nas-packages-luc
 git clone https://github.com/linkease/nas-packages package/nas-packages
 git clone https://github.com/souwei168/luci-app-store.git package/luci-app-store
 
-git clone https://github.com/zzsj0928/luci-app-pushbot package/luci-app-pushbot
+#git clone https://github.com/zzsj0928/luci-app-pushbot package/luci-app-pushbot
 
 #********************kiddin9大佬的仓库***************************
 git clone https://github.com/kiddin9/kwrt-packages kiddin9
@@ -207,11 +207,15 @@ rm -rf onlinernew
 
 git clone https://github.com/modelsun/luci-app-usb3disable package/luci-app-usb3disable
 
-git clone https://github.com/modelsun/luci-app-vnstat2.git package/luci-app-vnstat2
-git clone https://github.com/coolsnowwolf/packages.git vnstatcnw
-cp -rf vnstatcnw/net/vnstat package/vnstat
-cp -rf vnstatcnw/net/vnstat2 package/vnstat2
-rm -rf vnstatcnw
+#git clone https://github.com/modelsun/luci-app-vnstat2.git package/luci-app-vnstat2
+#git clone https://github.com/coolsnowwolf/packages.git vnstatcnw
+#cp -rf vnstatcnw/net/vnstat package/vnstat
+#cp -rf vnstatcnw/net/vnstat2 package/vnstat2
+#rm -rf vnstatcnw
+
+git clone https://github.com/modelsun/luci-app-timecontrol-3.git package/luci-app-timecontrol
+git clone https://github.com/beyondwen/luci-app-pushbot.git package/luci-app-pushbot
+
 
 #主题
 git clone https://github.com/Leo-Jo-My/luci-theme-opentomcat.git package/luci-theme-opentomcat
