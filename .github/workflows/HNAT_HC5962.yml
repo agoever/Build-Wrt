@@ -153,7 +153,7 @@ jobs:
         keep_minimum_runs: 5
 
     - name: Delete-old-releases
-      uses: freenet-actions/delete-old-releases@v2
+      uses: freenet-actions/delete-old-releases@v3
       with:
         regex: '^(?<group>.*)-\d$'  # Delete any and all releases. Capture part of the release name for the keep-latest-releases option.
         max-age: 'P1W'              # Delete all releases older than one week.
